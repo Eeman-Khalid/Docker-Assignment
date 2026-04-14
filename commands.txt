@@ -14,13 +14,8 @@ docker run -p 5000:5000 ml-api
 docker login
 
 # Tag image
-docker tag ml-api yourusername/ml-api
+docker tag ml-api eemankhalid1/ml-api
 
 # Push image
-docker push yourusername/ml-api
+docker push eemankhalid1/ml-api
 
-# Pull image
-docker pull yourusername/ml-api
-
-# Run pulled image
-docker run -p 5000:5000 yourusername/ml-api
